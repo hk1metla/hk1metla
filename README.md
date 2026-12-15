@@ -4,7 +4,7 @@ I'm based in Lahore, Pakistan, and hold a **First-Class BSc in Computer Science*
 
 I build experiments around questions that can change a result. Can a text classifier recognize a publisher? How many learners actually qualify for a ranking metric? I welcome research collaborations across applied AI, including language, vision, recommendation and optimization.
 
-**Website:** [hk1metla.github.io](https://hk1metla.github.io) · **Preprints:** [Skillens](https://doi.org/10.5281/zenodo.25169289), [QuantMind](https://doi.org/10.5281/zenodo.25178429) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kTKNd1AAAAAJ) · [LinkedIn](https://www.linkedin.com/in/shahzaibmetla/)
+**Website:** [hk1metla.github.io](https://hk1metla.github.io) · **CV:** [Academic CV (PDF)](https://hk1metla.github.io/Shahzaib-Naeem-CV.pdf) · **Preprints:** [Skillens](https://doi.org/10.5281/zenodo.25169289), [QuantMind](https://doi.org/10.5281/zenodo.25178429) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kTKNd1AAAAAJ) · [LinkedIn](https://www.linkedin.com/in/shahzaibmetla/)
 
 ## Selected work
 
